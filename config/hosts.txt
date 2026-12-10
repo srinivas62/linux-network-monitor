@@ -1,0 +1,16 @@
+# hosts.txt — hosts that port_scanner.sh is allowed to check.
+#
+# ⚠️  ONLY LIST HOSTS YOU OWN OR HAVE WRITTEN PERMISSION TO SCAN.
+#     Scanning someone else's server without permission can be
+#     illegal and can get your IP blocked. This file ships with
+#     localhost only, so the scanner is safe to run as-is.
+#
+# One host per line. Lines starting with # are comments and are ignored.
+# Blank lines are ignored.
+#
+# To add your own server, add a line like:
+#   192.168.1.50
+#   my-server.example.com
+
+127.0.0.1
+localhost
