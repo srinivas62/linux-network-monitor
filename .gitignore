@@ -1,0 +1,6 @@
+# Logs, reports and local secrets — never commit these.
+logs/
+reports/*.log
+*.log
+*.tmp
+.env
